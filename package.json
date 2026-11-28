@@ -1,0 +1,22 @@
+{
+  "name": "lawmargin",
+  "private": true,
+  "version": "0.1.0",
+  "description": "LawMargin — attorney compensation credits from Clio Manage data",
+  "packageManager": "pnpm@9.15.0",
+  "scripts": {
+    "dev": "pnpm --filter @lawmargin/web dev",
+    "build": "pnpm -r --filter=./packages/* build && pnpm --filter @lawmargin/web build",
+    "lint": "pnpm -r lint",
+    "test": "pnpm -r --filter=./packages/* test && pnpm --filter @lawmargin/web test",
+    "typecheck": "pnpm -r typecheck",
+    "db:types": "echo 'Generate types from Supabase after linking a project'"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.5"
+  }
+}
