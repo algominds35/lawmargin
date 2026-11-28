@@ -1,0 +1,11 @@
+# Minimal Supabase local config reference for LawMargin Phase 1.
+# Apply migrations with: supabase db push  (or SQL editor in hosted project)
+
+[project]
+id = "lawmargin"
+
+[api]
+enabled = true
+
+[db]
+major_version = 15
